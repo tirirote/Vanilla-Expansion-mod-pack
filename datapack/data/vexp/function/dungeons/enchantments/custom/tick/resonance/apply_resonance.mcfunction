@@ -13,6 +13,6 @@ execute if score @s vexp.enchant.resonance matches 3.. as @e[predicate=vexp:is_t
 execute as @e[predicate=vexp:is_target,distance=..2] unless score @s vexp.id = #combo_owner_id vexp.id at @s run function vexp:utils/motion/apply_knockback {strength:-1.5, y:0.05}
 
 # Feedback
-function vexp:dungeons/fx/enchantments/resonance
+execute positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/resonance
 
 tag @s remove vexp.enchantment_resonance

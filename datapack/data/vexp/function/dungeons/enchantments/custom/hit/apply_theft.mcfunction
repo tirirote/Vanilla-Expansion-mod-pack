@@ -11,7 +11,7 @@ execute as @e[tag=vexp.hitted] run function vexp:dungeons/enchantments/custom/hi
 execute at @e[tag=vexp.theft_target] run function vexp:dungeons/enchantments/custom/hit/theft_drop
 
 # Feedback
-execute as @e[tag=vexp.theft_target,limit=1] at @s run function vexp:dungeons/fx/enchantments/theft
+execute as @e[tag=vexp.theft_target,limit=1] at @s positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/theft
 
 # Cleanup
 tag @e[tag=vexp.theft_target] remove vexp.theft_target

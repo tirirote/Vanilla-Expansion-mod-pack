@@ -26,4 +26,4 @@ execute store result storage vexp:temp ender_slayer_damage float 0.1 run scorebo
 execute as @e[tag=vexp.hitted,type=#vexp:enchantment_ender_slayer_targets] run function vexp:dungeons/enchantments/custom/hit/ender_slayer_deal_bonus with storage vexp:temp
 
 # Feedback
-execute as @e[tag=vexp.hitted,type=#vexp:enchantment_ender_slayer_targets,limit=1] at @s run function vexp:dungeons/fx/enchantments/bane
+execute as @e[tag=vexp.hitted,type=#vexp:enchantment_ender_slayer_targets,limit=1] at @s positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/bane

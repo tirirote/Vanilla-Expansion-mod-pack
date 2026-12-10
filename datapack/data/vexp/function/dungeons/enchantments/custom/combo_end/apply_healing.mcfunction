@@ -9,4 +9,4 @@ effect give @s glowing 1 0 true
 team join vexp.gold
 
 #Healing FX
-function vexp:dungeons/fx/enchantments/healing
+execute positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/healing

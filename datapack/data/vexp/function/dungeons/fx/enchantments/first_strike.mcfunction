@@ -1,9 +1,9 @@
 # First Strike Feedback
-function vexp:utils/feedback/swoosh/spawn_swoosh {model:"vexp:first_strike",position:"~ ~1 ~",face_player:1,scale:2.1,lifetime:5,follow_owner:0,follow_offset_x:0,follow_offset_y:0,follow_offset_z:0}
+function vexp:utils/feedback/swoosh/spawn_swoosh {model:"vexp:first_strike",position:"~ ~ ~",face_player:1,scale:2.1,lifetime:5,follow_owner:0,follow_offset_x:0,follow_offset_y:0,follow_offset_z:0}
 
-particle flash{color:-1280} ~ ~1 ~ 1 1 1 1 0
-particle instant_effect{color:16770560,power:2} ~ ~1 ~ 0.3 0.3 0.3 0.3 3
-particle instant_effect{color:16744987,power:2} ~ ~1 ~ 0.3 0.3 0.3 0.3 1
-particle totem_of_undying ~ ~1 ~ 0.3 0.3 0.3 0.2 3
+particle flash{color:-1280} ~ ~ ~ 1 1 1 1 0
+particle instant_effect{color:16770560,power:2} ~ ~ ~ 0.3 0.3 0.3 0.3 3
+particle instant_effect{color:16744987,power:2} ~ ~ ~ 0.3 0.3 0.3 0.3 1
+particle totem_of_undying ~ ~ ~ 0.3 0.3 0.3 0.2 3
 function vexp:utils/sound {sound: "minecraft:entity.breeze.wind_burst", type: "player", pitch:1}
 function vexp:utils/sound {sound: "minecraft:block.respawn_anchor.deplete", type: "player", pitch:1}

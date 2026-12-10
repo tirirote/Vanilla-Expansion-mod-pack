@@ -31,6 +31,6 @@ execute store result storage vexp:temp backstab_damage float 0.1 run scoreboard 
 execute as @e[tag=vexp.backstab_target] run function vexp:dungeons/enchantments/custom/hit/backstab_deal_bonus with storage vexp:temp
 
 #Feedback
-execute as @e[tag=vexp.backstab_target,limit=1] at @s run function vexp:dungeons/fx/enchantments/backstab
+execute as @e[tag=vexp.backstab_target,limit=1] at @s positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/backstab
 
 tag @e[tag=vexp.backstab_target] remove vexp.backstab_target

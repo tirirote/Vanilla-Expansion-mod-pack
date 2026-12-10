@@ -17,4 +17,4 @@ execute store result storage vexp:temp first_strike_damage float 0.1 run scorebo
 execute as @e[tag=vexp.hitted] run function vexp:dungeons/enchantments/custom/hit/first_strike_deal_bonus with storage vexp:temp
 
 #Feedback
-execute as @e[tag=vexp.hitted,limit=1] at @s run function vexp:dungeons/fx/enchantments/first_strike
+execute as @e[tag=vexp.hitted,limit=1] at @s positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/first_strike

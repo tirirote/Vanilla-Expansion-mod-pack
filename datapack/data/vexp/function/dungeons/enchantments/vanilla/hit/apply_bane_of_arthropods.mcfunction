@@ -25,4 +25,4 @@ execute store result storage vexp:temp bane_damage float 0.1 run scoreboard play
 execute as @e[tag=vexp.hitted,type=#vexp:enchantment_bane_targets] run function vexp:dungeons/enchantments/vanilla/hit/bane_deal_bonus with storage vexp:temp
 
 # Feedback
-execute as @e[tag=vexp.hitted,type=#vexp:enchantment_bane_targets,limit=1] at @s run function vexp:dungeons/fx/enchantments/bane
+execute as @e[tag=vexp.hitted,type=#vexp:enchantment_bane_targets,limit=1] at @s positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/bane

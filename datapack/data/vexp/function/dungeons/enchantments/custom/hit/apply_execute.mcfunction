@@ -16,5 +16,5 @@ execute store result storage vexp:temp execute_damage float 0.1 run scoreboard p
 execute as @e[tag=vexp.hitted] run function vexp:dungeons/enchantments/custom/hit/execute_try
 
 # Feedback
-execute as @e[tag=vexp.hitted,limit=1] at @s run function vexp:dungeons/fx/enchantments/execute
+execute as @e[tag=vexp.hitted,limit=1] at @s positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/execute
 function vexp:utils/sound {sound: "minecraft:entity.ravager.step", type: "player", pitch:1}

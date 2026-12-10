@@ -30,6 +30,6 @@ execute store result storage vexp:temp pursuit_damage float 0.1 run scoreboard p
 execute as @e[tag=vexp.hitted] at @s run function vexp:dungeons/enchantments/custom/hit/pursuit_deal_bonus with storage vexp:temp
 
 # Feedback
-execute as @e[tag=vexp.hitted,limit=1] at @s run function vexp:dungeons/fx/enchantments/pursuit
+execute as @e[tag=vexp.hitted,limit=1] at @s positioned ~ ~1 ~ run function vexp:dungeons/fx/enchantments/pursuit
 
 function vexp:utils/sound {sound: "minecraft:entity.vex.hurt", type: "player", pitch:1}
