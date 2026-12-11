@@ -15,6 +15,9 @@ scoreboard players set #did_cook vexp.math 0
 
 # Transformaciones al completar 60 ticks
 execute if score #can_cook vexp.math matches 1.. run function vexp:custom_block/blocks/frying_pan/cooking_items
+execute unless score #did_cook vexp.math matches 1 if score @s vexp.cook_time matches 1.. if score @s vexp.rand matches 2 run particle smoke ^ ^.2 ^ 0.1 0.05 0.1 0.01 1
+execute unless score #did_cook vexp.math matches 1 if score @s vexp.cook_time matches 1.. if score @s vexp.rand matches 5 run particle smoke ^ ^.2 ^ 0.15 0.05 0.15 0.01 3
+execute unless score #did_cook vexp.math matches 1 if score @s vexp.cook_time matches 1.. if score @s vexp.rand matches 7 run particle smoke ^ ^.2 ^ 0.1 0.05 0.1 0.01 1
 
 execute if score #did_cook vexp.math matches 1 run data modify entity @s data.vexp.cook_time set value 0
 execute if score #did_cook vexp.math matches 1 run function vexp:custom_block/blocks/frying_pan/spawn_item_visual
@@ -25,6 +28,3 @@ execute if score #did_cook vexp.math matches 1 run particle large_smoke ^ ^.2 ^ 
 # 4. Añadir animación de jitter
 execute if score #did_cook vexp.math matches 1 run tag @s add vexp.block.jitter
 execute if score #did_cook vexp.math matches 1 run scoreboard players set @s vexp.block_anim 10
-
-execute if score #can_cook vexp.math matches 1.. if score @s vexp.cook_time matches 30..50 run particle smoke ^ ^.2 ^ 0.05 0.05 0.05 0 1
-execute if score #can_cook vexp.math matches 1.. if score @s vexp.cook_time matches ..10 run particle smoke ^ ^.2 ^ 0.05 0.05 0.05 0 1

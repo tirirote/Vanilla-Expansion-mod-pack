@@ -1096,8 +1096,29 @@
           ],
           "fallback": {
             "type": "minecraft:model",
-            "model": "vexp:block/cooking/frying_pan"
+            "model": "vexp:block/cooking/frying_pan/frying_pan"
           }
+        }
+      },
+      {
+        "when": "vexp:frying_pan_sauce_water",
+        "model": {
+          "type": "minecraft:model",
+          "model": "vexp:block/cooking/frying_pan/frying_pan_sauce_water"
+        }
+      },
+      {
+        "when": "vexp:frying_pan_sauce_almost_ready",
+        "model": {
+          "type": "minecraft:model",
+          "model": "vexp:block/cooking/frying_pan/frying_pan_sauce_almost_ready"
+        }
+      },
+      {
+        "when": "vexp:frying_pan_sauce_ready",
+        "model": {
+          "type": "minecraft:model",
+          "model": "vexp:block/cooking/frying_pan/frying_pan_sauce_ready"
         }
       },
       {

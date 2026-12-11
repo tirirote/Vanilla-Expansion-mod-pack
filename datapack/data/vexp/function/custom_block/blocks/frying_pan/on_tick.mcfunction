@@ -1,5 +1,11 @@
 # Se ejecuta AS la interaction de la sarten
 
+# Random for particles
+execute store result score @s vexp.rand run random value 0..30
+
+# Estado sauce: logica propia
+execute if entity @s[tag=vexp.frying_pan_sauce_init] run return run function vexp:custom_block/blocks/frying_pan/sauce_tick
+
 # Si no hay item dentro, reiniciamos el timer
 execute unless data entity @s data.vexp.pan_item run data modify entity @s data.vexp.cook_time set value 0
 

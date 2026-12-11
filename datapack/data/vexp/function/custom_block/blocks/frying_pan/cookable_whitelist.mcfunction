@@ -20,14 +20,14 @@ execute if data entity @s data.vexp.pan_item{id:"minecraft:brown_egg"} run score
 execute if data entity @s data.vexp.pan_item{id:"minecraft:blue_egg"} run scoreboard players set #can_cook vexp.math 1
 execute if data entity @s data.vexp.pan_item{id:"minecraft:command_block"} run scoreboard players set #can_cook vexp.math 1
 
-execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"beef_strip"}}}} run scoreboard players set #can_cook vexp.math 1
-execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"chicken_strip"}}}} run scoreboard players set #can_cook vexp.math 1
-execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"chicken_breast"}}}} run scoreboard players set #can_cook vexp.math 1
-execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"chicken_drumstick"}}}} run scoreboard players set #can_cook vexp.math 1
-execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"porkchop_strip"}}}} run scoreboard players set #can_cook vexp.math 1
-execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"cod_strip"}}}} run scoreboard players set #can_cook vexp.math 1
-execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"salmon_strip"}}}} run scoreboard players set #can_cook vexp.math 1
-execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"pufferfish_strip"}}}} run scoreboard players set #can_cook vexp.math 1
+#execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"beef_strip"}}}} run scoreboard players set #can_cook vexp.math 1
+#execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"chicken_strip"}}}} run scoreboard players set #can_cook vexp.math 1
+#execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"chicken_breast"}}}} run scoreboard players set #can_cook vexp.math 1
+#execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"chicken_drumstick"}}}} run scoreboard players set #can_cook vexp.math 1
+#execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"porkchop_strip"}}}} run scoreboard players set #can_cook vexp.math 1
+#execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"cod_strip"}}}} run scoreboard players set #can_cook vexp.math 1
+#execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"salmon_strip"}}}} run scoreboard players set #can_cook vexp.math 1
+#execute if data entity @s data.vexp.pan_item{components:{"minecraft:custom_data":{vexp:{type:"food",id:"pufferfish_strip"}}}} run scoreboard players set #can_cook vexp.math 1
 
 # Cocina vanilla
 execute if data entity @s data.vexp.pan_item{id:"minecraft:chicken"} run scoreboard players set #can_cook vexp.math 1

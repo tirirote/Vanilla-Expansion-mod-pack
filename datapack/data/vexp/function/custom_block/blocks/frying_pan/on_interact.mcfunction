@@ -4,12 +4,11 @@
 execute on target run tag @s add vexp.frying_pan_user
 data remove storage vexp:custom_block frying_pan_pickup
 
-# Mano vacia: recuperar el item guardado
-execute unless data entity @a[tag=vexp.frying_pan_user,limit=1] SelectedItem unless data entity @s data.vexp.pan_item run function vexp:custom_block/macro/sound {sound:"minecraft:block.lantern.hit"}
-execute unless data entity @a[tag=vexp.frying_pan_user,limit=1] SelectedItem run function vexp:custom_block/blocks/frying_pan/pickup_cooked_item
-
-# Mano con item: insertar uno si la sarten esta vacia
-execute if data entity @a[tag=vexp.frying_pan_user,limit=1] SelectedItem unless data entity @s data.vexp.pan_item run function vexp:custom_block/blocks/frying_pan/insert_new_item
+# El estado se captura antes porque la interaccion puede cambiarlo
+scoreboard players set #sauce vexp.math 0
+execute if entity @s[tag=vexp.frying_pan_sauce_init] run scoreboard players set #sauce vexp.math 1
+execute if score #sauce vexp.math matches 1 run function vexp:custom_block/blocks/frying_pan/sauce_interact
+execute if score #sauce vexp.math matches 0 run function vexp:custom_block/blocks/frying_pan/interact_plain
 
 # 4. Añadir animación de jitter
 tag @s add vexp.block.jitter

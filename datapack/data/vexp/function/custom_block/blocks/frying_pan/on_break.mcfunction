@@ -8,5 +8,7 @@ execute if data storage vexp:custom_block frying_pan_break_item as @e[type=item,
 execute as @e[type=item,tag=vexp.frying_pan.loot,sort=nearest,limit=1,distance=..1] at @s run function vexp:utils/motion/apply_random_motion {"range":10,"scale":0.01}
 tag @e[type=item,tag=vexp.frying_pan.loot,sort=nearest,limit=1,distance=..1] remove vexp.frying_pan.loot
 
+execute if entity @s[tag=vexp.frying_pan_sauce_init] unless entity @s[tag=vexp.frying_pan_sauce_ready] run function vexp:custom_block/blocks/frying_pan/sauce_drop_items
+
 # Limpiar visual interno
 function vexp:custom_block/blocks/frying_pan/clear_item_visual

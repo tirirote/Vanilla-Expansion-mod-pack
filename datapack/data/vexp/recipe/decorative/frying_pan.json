@@ -19,7 +19,7 @@
             "width": 0.95,
             "height": 0.35,
             "type": "frying_pan",
-            "name": "Sartén",
+            "name": "Perol",
             "s_place": "minecraft:block.lantern.place",
             "s_break": "minecraft:block.lantern.break",
             "p_break": "minecraft:block{block_state:{Name:'minecraft:iron_chain'}}",
@@ -35,7 +35,7 @@
         "strings": ["vexp:frying_pan"]
       },
       "minecraft:item_name": {
-        "text": "Sartén",
+        "text": "Perol",
         "italic": false
       }
     }
