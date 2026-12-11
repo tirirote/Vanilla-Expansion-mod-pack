@@ -12,3 +12,4 @@ execute as @e[type=minecraft:item_display,tag=vexp.scythe_projectile,sort=neares
 
 # Feedback
 function vexp:dungeons/fx/right_click/bone
+function vexp:utils/sound {sound: "minecraft:entity.evoker.cast_spell", type: "player", pitch:1}

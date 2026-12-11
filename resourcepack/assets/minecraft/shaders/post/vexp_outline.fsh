@@ -5,27 +5,27 @@ const int VEXP_OUTLINE_MODE = 1; // 0=multiply (tints toward the line color), 1=
 
 const float VEXP_OUTLINE_THICKNESS = 2.0; // Line width in screen pixels at the reference distance.
 const float VEXP_OUTLINE_DISTANCE_SCALE = 1.0; // How much width shrinks with distance: 0=constant, 1=true perspective scaling.
-const float VEXP_OUTLINE_SCALE_REFERENCE = 4.0; // Distance in blocks where the line has exactly the base thickness.
+const float VEXP_OUTLINE_SCALE_REFERENCE = 2.0; // Distance in blocks where the line has exactly the base thickness.
 const float VEXP_OUTLINE_MIN_THICKNESS = 1.0; // Narrowest drawable line in pixels; thinner lines fade out instead of shrinking.
 const float VEXP_OUTLINE_MAX_THICKNESS = 4.0; // Widest line in pixels, to cap growth up close.
 
-const vec3 VEXP_OUTLINE_COLOR = vec3(0.65, 0.65, 0.5); // Line color; black with multiply gives dark lines.
-const float VEXP_OUTLINE_STRENGTH = 0.2; // Line opacity, 0..1.
-const float VEXP_OUTLINE_CONTRAST = 1.0; // Edge-mask contrast around 0.5; above 1 is crisper, below 1 softer.
+const vec3 VEXP_OUTLINE_COLOR = vec3(0.6, 0.55, 0.45); // Line color; black with multiply gives dark lines.
+const float VEXP_OUTLINE_STRENGTH = 0.4; // Line opacity, 0..1.
+const float VEXP_OUTLINE_CONTRAST = 0.9; // Edge-mask contrast around 0.5; above 1 is crisper, below 1 softer.
 
 const bool VEXP_OUTLINE_ONE_SIDED = true; // Draws only on the nearer surface; false draws on both sides.
 const float VEXP_OUTLINE_THRESHOLD = 0.02; // Depth jump, as a fraction of distance, where an edge starts.
-const float VEXP_OUTLINE_SOFTNESS = 0.5; // Width of the threshold ramp; smaller is a harder edge.
+const float VEXP_OUTLINE_SOFTNESS = 0.4; // Width of the threshold ramp; smaller is a harder edge.
 const float VEXP_OUTLINE_MAX_DISTANCE = 64.0; // Distance in blocks where lines are fully faded out.
 const float VEXP_OUTLINE_FADE_RANGE = 64.0; // Blocks over which lines fade before the max distance; set equal to the max for a fade from the camera.
-const float VEXP_OUTLINE_FADE_CURVE = 1.25; // Fade shape: 1=smooth S-curve, above 1 fades faster early, below 1 holds strength longer.
+const float VEXP_OUTLINE_FADE_CURVE = 0.85; // Fade shape: 1=smooth S-curve, above 1 fades faster early, below 1 holds strength longer.
 const float VEXP_OUTLINE_NEAR_PLANE = 0.05; // Camera near plane used to linearize depth.
 const bool VEXP_OUTLINE_REVERSED_DEPTH = false; // Set true on 26.2+ where the depth buffer is reversed.
 
 const bool VEXP_OUTLINE_COLOR_ENABLED = true; // Adds lines where the lit scene changes color or brightness on the same surface.
 const int VEXP_OUTLINE_COLOR_SOURCE = 0; // 0=color distance (RGB), 1=luminance only (light and shadow edges).
 const float VEXP_OUTLINE_COLOR_THRESHOLD = 0.02; // Scene difference where a color line starts; raise it to drop texture detail.
-const float VEXP_OUTLINE_COLOR_SOFTNESS = 0.5; // Width of the color threshold ramp; smaller is harder.
+const float VEXP_OUTLINE_COLOR_SOFTNESS = 0.4; // Width of the color threshold ramp; smaller is harder.
 const float VEXP_OUTLINE_COLOR_STRENGTH = 1.0; // Color-line weight against depth lines, 0..1.
 const float VEXP_OUTLINE_COLOR_DEPTH_GATE = 0.5; // Color lines are skipped across depth jumps above this fraction.
 

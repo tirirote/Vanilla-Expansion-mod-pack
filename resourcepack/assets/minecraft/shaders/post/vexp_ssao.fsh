@@ -3,12 +3,12 @@
 #moj_import <minecraft:vexp_screen_space.glsl>
 
 const bool VEXP_SSAO_ENABLED = true; // Master switch; false disables occlusion.
-const float VEXP_SSAO_RADIUS = 0.5; // Search radius in blocks; larger darkens wider corners.
+const float VEXP_SSAO_RADIUS = 1.0; // Search radius in blocks; larger darkens wider corners.
 const float VEXP_SSAO_BIAS = 0.05; // Depth tolerance in blocks against self-shadowing.
-const float VEXP_SSAO_INTENSITY = 0.35; // Occlusion strength, 0..1; 0 disables the darkening.
-const float VEXP_SSAO_POWER = 2.0; // Occlusion curve; above 1 darkens only the deepest corners.
-const float VEXP_SSAO_FADE_START = 24.0; // Distance in blocks where occlusion starts fading out.
-const float VEXP_SSAO_FADE_END = 96.0; // Distance in blocks where occlusion is gone.
+const float VEXP_SSAO_INTENSITY = 0.5; // Occlusion strength, 0..1; 0 disables the darkening.
+const float VEXP_SSAO_POWER = 0.95; // Occlusion curve; above 1 darkens only the deepest corners.
+const float VEXP_SSAO_FADE_START = 16.0; // Distance in blocks where occlusion starts fading out.
+const float VEXP_SSAO_FADE_END = 48.0; // Distance in blocks where occlusion is gone.
 const int VEXP_SSAO_SAMPLES = 24; // Hemisphere samples per pixel; fixed at compile time.
 
 uniform sampler2D MainDepthSampler;

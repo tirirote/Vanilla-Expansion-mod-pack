@@ -1,7 +1,7 @@
 #version 330
 
 // VEXP pass parameters should document purpose, units/range, and neutral value beside each control.
-const float VEXP_COLOR_PROFILE_STRENGTH = 0.5; // Day/night tint blend: 0 disables it, 1 applies it fully.
+const float VEXP_COLOR_PROFILE_STRENGTH = 0.7; // Day/night tint blend: 0 disables it, 1 applies it fully.
 const vec3 VEXP_COLOR_PROFILE_DAY_TINT = vec3(0.6, 0.75, 0.85); // RGB multiplier for daytime color grading.
 const vec3 VEXP_COLOR_PROFILE_NIGHT_TINT = vec3(0.85, 0.6, 0.75); // RGB multiplier for nighttime color grading.
 

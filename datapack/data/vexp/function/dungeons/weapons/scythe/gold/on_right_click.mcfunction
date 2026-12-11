@@ -10,3 +10,4 @@ execute as @e[type=minecraft:item_display,tag=vexp.scythe_projectile,tag=vexp.te
 
 # Feedback
 function vexp:dungeons/fx/right_click/gold
+function vexp:utils/sound {sound: "minecraft:entity.evoker.cast_spell", type: "player", pitch:1}

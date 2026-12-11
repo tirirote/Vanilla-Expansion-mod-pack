@@ -1,10 +1,10 @@
 #version 330
 
-const bool VEXP_PIXELATE_ENABLED = false; // Master switch; false leaves the scene untouched.
-const float VEXP_PIXELATE_BLOCK_SIZE = 2.0; // Block size in screen pixels; 1 is no pixelation.
-const int VEXP_PIXELATE_COLOR_LEVELS = 0; // Shades per channel after quantizing; 0 keeps full color, 4 to 16 is retro.
+const bool VEXP_PIXELATE_ENABLED = true; // Master switch; false leaves the scene untouched.
+const float VEXP_PIXELATE_BLOCK_SIZE = 1.0; // Block size in screen pixels; 1 is no pixelation.
+const int VEXP_PIXELATE_COLOR_LEVELS = 20; // Shades per channel after quantizing; 0 keeps full color, 4 to 16 is retro.
 const float VEXP_PIXELATE_DITHER = 0.0; // Ordered dither on quantized colors, 0..1; needs color levels above 0.
-const float VEXP_PIXELATE_MIX = 1.0; // Blend with the original image; 0 is off, 1 is the full effect.
+const float VEXP_PIXELATE_MIX = 0.7; // Blend with the original image; 0 is off, 1 is the full effect.
 
 const float VEXP_BAYER_4X4[16] = float[16](
     0.0, 8.0, 2.0, 10.0,
