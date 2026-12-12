@@ -4,6 +4,7 @@
 #moj_import <minecraft:dynamictransforms.glsl>
 #moj_import <minecraft:globals.glsl>
 #moj_import <minecraft:vexp_color_profile.glsl>
+#moj_import <minecraft:vexp_posterize.glsl>
 
 uniform sampler2D Sampler0;
 
@@ -24,6 +25,7 @@ void main() {
 #endif
     if (vexpIsUiPass < 0.5) {
         color.rgb = vexp_apply_color_profile(color.rgb, GameTime);
+        color.rgb = vexp_posterize_color(color.rgb);
     }
     fragColor = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, FogColor);
 }

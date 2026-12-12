@@ -5,6 +5,7 @@
 #moj_import <minecraft:chunksection.glsl>
 #moj_import <minecraft:vexp_cave_fog.glsl>
 #moj_import <minecraft:vexp_color_profile.glsl>
+#moj_import <minecraft:vexp_posterize.glsl>
 
 uniform sampler2D Sampler0;
 
@@ -132,6 +133,7 @@ void main() {
 
     color = mix(FogColor * vec4(1, 1, 1, color.a), color, ChunkVisibility);
     color.rgb = vexp_apply_color_profile(color.rgb, GameTime);
+    color.rgb = vexp_posterize_color(color.rgb);
     color = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, FogColor);
 
     float caveFog = vexp_cave_fog_amount(float(CameraBlockPos.y), sphericalVertexDistance, cylindricalVertexDistance);

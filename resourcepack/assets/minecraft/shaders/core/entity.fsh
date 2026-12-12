@@ -5,6 +5,7 @@
 #moj_import <minecraft:dynamictransforms.glsl>
 #moj_import <minecraft:vexp_cave_fog.glsl>
 #moj_import <minecraft:vexp_color_profile.glsl>
+#moj_import <minecraft:vexp_posterize.glsl>
 
 const bool VEXP_DEBUG_UI_PASS = false; // Replaces output with UI/world pass colors for diagnosis.
 
@@ -69,6 +70,7 @@ void main() {
  #ifndef EMISSIVE
      if (vexpIsUiPass < 0.5) {
          color.rgb = vexp_apply_color_profile(color.rgb, GameTime);
+         color.rgb = vexp_posterize_color(color.rgb);
      }
  #endif
      if (vexpIsUiPass < 0.5) {

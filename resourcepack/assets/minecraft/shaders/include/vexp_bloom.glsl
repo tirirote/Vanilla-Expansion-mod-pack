@@ -3,23 +3,24 @@
 const bool VEXP_BLOOM_ENABLED = true; // Master switch; false leaves the scene untouched (the blur passes still run).
 
 const int VEXP_BLOOM_SOURCE = 1; // Brightness measure: 0=luminance, 1=brightest RGB channel.
-const float VEXP_BLOOM_THRESHOLD = 0.4; // Brightness where a pixel starts feeding the bloom.
-const float VEXP_BLOOM_KNEE = 0.4; // Half-width of the threshold ramp; larger gives a softer cutoff.
+const float VEXP_BLOOM_THRESHOLD = 0.45; // Brightness where a pixel starts feeding the bloom.
+const float VEXP_BLOOM_KNEE = 0.3; // Half-width of the threshold ramp; larger gives a softer cutoff.
 
-const float VEXP_BLOOM_SIZE = 4.0; // Blur radius in screen pixels.
+const float VEXP_BLOOM_SIZE = 1.5; // Blur radius in screen pixels.
 const float VEXP_BLOOM_SOFTNESS = 0.5; // Blur falloff, 0..1; low keeps a tight core, high spreads evenly.
 
-const float VEXP_BLOOM_INTENSITY = 1.25; // Bloom strength multiplier.
-const vec3 VEXP_BLOOM_COLOR = vec3(0.6, 0.55, 0.35); // Tint multiplied into the bloom; white leaves source colors.
-const float VEXP_BLOOM_CONTRAST = 0.65; // Power curve on the bloom; above 1 shrinks it to the brightest cores.
-const float VEXP_BLOOM_SATURATION = 1.25; // Bloom saturation; 0 is grayscale, above 1 is more vivid.
+const float VEXP_BLOOM_INTENSITY = 1.5; // Bloom strength multiplier.
+const vec3 VEXP_BLOOM_COLOR = vec3(0.65, 0.55, 0.3); // Tint multiplied into the bloom; white leaves source colors.
+const float VEXP_BLOOM_CONTRAST = 0.5; // Power curve on the bloom; above 1 shrinks it to the brightest cores.
+const float VEXP_BLOOM_SATURATION = 2.5; // Bloom saturation; 0 is grayscale, above 1 is more vivid.
 const int VEXP_BLOOM_MODE = 0; // How bloom joins the scene: 0=add, 1=screen (never overexposes).
+
 const bool VEXP_BLOOM_DEBUG = false; // Shows only the bloom.
 
 const int VEXP_BLOOM_TAPS = 24; // Blur samples per side; fixed at compile time.
 
-const float VEXP_BLOOM_FOG_START = 24; // Distance in blocks where bloom starts fading out.
-const float VEXP_BLOOM_FOG_END = 396; // Distance in blocks where bloom is fully removed.
+const float VEXP_BLOOM_FOG_START = 8; // Distance in blocks where bloom starts fading out.
+const float VEXP_BLOOM_FOG_END = 512; // Distance in blocks where bloom is fully removed.
 
 float vexp_bloom_level(vec3 color) {
     return VEXP_BLOOM_SOURCE == 1 ? max(color.r, max(color.g, color.b)) : dot(color, vec3(0.2126, 0.7152, 0.0722));

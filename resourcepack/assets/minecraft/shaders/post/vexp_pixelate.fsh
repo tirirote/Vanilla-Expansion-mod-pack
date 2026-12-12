@@ -1,6 +1,6 @@
 #version 330
 
-const bool VEXP_PIXELATE_ENABLED = true; // Master switch; false leaves the scene untouched.
+const bool VEXP_PIXELATE_ENABLED = false; // Master switch; false leaves the scene untouched.
 const float VEXP_PIXELATE_BLOCK_SIZE = 1.0; // Block size in screen pixels; 1 is no pixelation.
 const int VEXP_PIXELATE_COLOR_LEVELS = 20; // Shades per channel after quantizing; 0 keeps full color, 4 to 16 is retro.
 const float VEXP_PIXELATE_DITHER = 0.0; // Ordered dither on quantized colors, 0..1; needs color levels above 0.
