@@ -7,9 +7,9 @@ const float VEXP_BLOOM_THRESHOLD = 0.45; // Brightness where a pixel starts feed
 const float VEXP_BLOOM_KNEE = 0.3; // Half-width of the threshold ramp; larger gives a softer cutoff.
 
 const float VEXP_BLOOM_SIZE = 1.5; // Blur radius in screen pixels.
-const float VEXP_BLOOM_SOFTNESS = 0.5; // Blur falloff, 0..1; low keeps a tight core, high spreads evenly.
+const float VEXP_BLOOM_SOFTNESS = 0.3; // Blur falloff, 0..1; low keeps a tight core, high spreads evenly.
 
-const float VEXP_BLOOM_INTENSITY = 1.5; // Bloom strength multiplier.
+const float VEXP_BLOOM_INTENSITY = 1.0; // Bloom strength multiplier.
 const vec3 VEXP_BLOOM_COLOR = vec3(0.65, 0.55, 0.3); // Tint multiplied into the bloom; white leaves source colors.
 const float VEXP_BLOOM_CONTRAST = 0.5; // Power curve on the bloom; above 1 shrinks it to the brightest cores.
 const float VEXP_BLOOM_SATURATION = 2.5; // Bloom saturation; 0 is grayscale, above 1 is more vivid.
